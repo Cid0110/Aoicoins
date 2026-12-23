@@ -26,6 +26,10 @@ local.properties
 *.iml
 local.properties
 
+# Kotlin / 本地发布产物
+.kotlin/
+/dist/
+
 # 敏感签名文件（极度重要）
 *.jks
 *.keystore
